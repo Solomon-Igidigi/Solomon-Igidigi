@@ -1,22 +1,44 @@
 # Hi, I'm Solomon Igidigi 👋
-### Aspiring Cloud & DevOps Engineer | Ex-IT Support Specialist
 
-I bridge the gap between traditional IT infrastructure and modern Cloud/DevOps practices. With a strong foundation in system administration, troubleshooting, and user support, I now build scalable, automated, and secure cloud infrastructure.
+### IT Infrastructure | Cloud & DevOps | AWS | Azure | Linux
 
----
+I'm an IT professional with a Computer Engineering background and hands-on experience in IT support, troubleshooting, system administration, and cloud infrastructure.
 
-##  Featured DevOps Projects
-* **[CI/CD Pipeline with Docker, GitHub Actions & Kubernetes]([Link](https://github.com/Solomon-Igidigi/CICD-k8s-app))**: build a CI/CD pipeline that automates the process of building and delivering a containerized application using GitHub Actions and Docker.
-* **[Dockerized-Application-Deployment]([Link](https://github.com/Solomon-Igidigi/Dockerized-Application-Deployment-Node.js-Docker-VirtualBox-))**: Deploy a simple Node.js application using Docker in a Linux (Ubuntu) environment hosted on VirtualBox.
+I'm building practical Cloud and DevOps skills through projects involving AWS, Microsoft Azure, Linux, Docker, Kubernetes, CI/CD automation, and infrastructure monitoring.
 
-##  Tech Stack & Tools
-* **Cloud Platforms**: AWS (EC2, S3, RDS, IAM), Azure
-* **Infrastructure as Code (IaC)**: Terraform, Ansible
-* **CI/CD & Automation**: GitHub Actions, Bash Scripting
-* **Containers & Orchestration**: Docker, Kubernetes
-* **Operating Systems & Networking**: Linux (Ubuntu), TCP/IP, DNS
+## Technical Skills
 
-##  Connect With Me
-* 💼 LinkedIn: http://www.linkedin.com/in/solomon-igidigi-a03667370
-* 📧 Email: solomon.igidigi@outlook.com
-* 🌐 Portfolio/Blog: 
+- **Cloud Platforms:** AWS, Microsoft Azure
+- **Operating Systems:** Linux (Ubuntu), Windows
+- **Networking:** TCP/IP, DNS, SSH, firewalls, security groups
+- **Containers & Orchestration:** Docker, Kubernetes, Minikube
+- **CI/CD & Version Control:** Git, GitHub Actions
+- **Monitoring:** Prometheus, Grafana, Node Exporter
+- **Scripting:** Bash, Python
+
+## Featured Projects
+
+| Project | What it demonstrates |
+|---|---|
+| [AWS Application Load Balancer with EC2 and Nginx](https://github.com/Solomon-Igidigi/aws-alb-ec2-nginx-deployment) | EC2, ALB, target groups, health checks, security groups, and Linux administration |
+| [AWS EC2 Access to S3 Using IAM Roles](https://github.com/Solomon-Igidigi/AWS-EC2-S3-IAM-Role) | IAM roles, least-privilege permissions, temporary credentials, and S3 access |
+| [CI/CD Pipeline with Docker and Kubernetes](https://github.com/Solomon-Igidigi/CICD-k8s-app) | GitHub Actions, Docker image builds, registry publishing, and a Minikube deployment workflow |
+| [Kubernetes Application Deployment](https://github.com/Solomon-Igidigi/Kubernetes-Deployment-Application) | Kubernetes Deployments, Services, scaling, and self-healing |
+| [Linux Server Hardening](https://github.com/Solomon-Igidigi/Linux-Server-Hardening-Project-) | SSH hardening, UFW firewall, Fail2Ban, and least privilege |
+| [AWS S3 Static Website Hosting](https://github.com/Solomon-Igidigi/aws-static-web-hosting) | S3 static website hosting, bucket policies, and public-access configuration |
+
+## Certifications & Professional Learning
+
+- **Kubernetes and Cloud Native Associate (KCNA)** — CNCF
+- **IBM DevOps and Software Engineering Professional Certificate** — In progress
+- **KodeKloud 100 Days of DevOps** — Completed
+
+## What I'm Working Towards
+
+I'm focused on growing into IT Infrastructure, Cloud Support, and Junior DevOps engineering roles by strengthening my practical skills and documenting hands-on projects.
+
+## Connect With Me
+
+- **LinkedIn:** [Solomon Igidigi](https://www.linkedin.com/in/solomon-igidigi-a03667370)
+- **Email:** [solomon.igidigi@outlook.com](mailto:solomon.igidigi@outlook.com)
+- **GitHub:** [Solomon-Igidigi](https://github.com/Solomon-Igidigi)
