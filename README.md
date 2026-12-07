@@ -1,6 +1,6 @@
 # Hi, I'm Solomon Igidigi 👋
 
-### IT Infrastructure | Cloud & DevOps | AWS | Azure | Linux
+### IT Infrastructure | Cloud & DevOps | AWS | Azure | Linux | Kubernetes
 
 I'm an IT professional with a Computer Engineering background and hands-on experience in IT support, troubleshooting, system administration, and cloud infrastructure.
 
@@ -29,9 +29,12 @@ I'm building practical Cloud and DevOps skills through projects involving AWS, M
 
 ## Certifications & Professional Learning
 
-- **Kubernetes and Cloud Native Associate (KCNA)** — CNCF
 - **IBM DevOps and Software Engineering Professional Certificate** — In progress
+- **Kubernetes and Cloud Native Associate (KCNA)** — CNCF
+- **CompTIA Cloud+ Training** - Heirs Technologies
 - **KodeKloud 100 Days of DevOps** — Completed
+- **KodeKloud 50 Days of AWS** — In progress
+- **KodeKloud 50 Days of Azure** — In progress
 
 ## What I'm Working Towards
 
